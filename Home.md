@@ -1,5 +1,4 @@
-# WELCOME TO GROWING HEARTS
+# Welcome to Growing Hearts
 
-## ABOUT US
-
-### WE ARE A NPO THAT HELPS KIDS ON ASYLUMS LEARN AND BECOME SMARTER
+## About us
+### We are a NPO (non profit organization) that help kids on a asylum , learn and grow to be smarter than before.
